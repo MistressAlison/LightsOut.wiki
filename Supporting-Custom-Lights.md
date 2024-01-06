@@ -1,5 +1,5 @@
 ## Adding Custom Light
-Adding custom light to a supported object is handled by adding the two methods to the object: `_lightsOutGetXYRI()` and `_lightsOutGetColor()`, which will be accessed via reflection. As such, support can be added without needing to add LightsOut as a dependency in your pom.
+Adding custom light to a supported object is handled by adding two methods to the object: `_lightsOutGetXYRI()` and `_lightsOutGetColor()`, which will be accessed via reflection. As such, support can be added without needing to add LightsOut as a dependency in your pom.
 
 `_lightsOutGetColor` should return an array of Colors, one color for each light you wish to add.
 
