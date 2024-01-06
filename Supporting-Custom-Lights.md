@@ -1,5 +1,5 @@
 ## Adding Custom Light
-Adding custom light to a supported object is handled by adding the two methods to the object: `_lightsOutGetXYRI()` and `_lightsOutGetColor()`, which will be accessed via reflection.
+Adding custom light to a supported object is handled by adding the two methods to the object: `_lightsOutGetXYRI()` and `_lightsOutGetColor()`, which will be accessed via reflection. As such, support can be added without needing to add LightsOut as a dependency in your pom.
 
 `_lightsOutGetColor` should return an array of Colors, one color for each light you wish to add.
 
@@ -32,7 +32,7 @@ An additional example, used to make a power that gets brighter the more stacks y
 ```
 
 ## Adding Character Select Screen Lights
-By adding two additional methods to your character, you can add lights into their character select screen. They are: `_lightsOutGetCharSelectXYRI()` and `_lightsOutGetCharSelectColor()` which function exactly like their non-select screen counterparts.
+By adding two additional methods to your character class, you can add lights into their character select screen. They are: `_lightsOutGetCharSelectXYRI()` and `_lightsOutGetCharSelectColor()` which function exactly like their non-select screen counterparts.
 
 An example of adding multiple lights to a select screen:
 ```java
