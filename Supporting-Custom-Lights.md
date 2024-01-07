@@ -7,12 +7,10 @@ Adding custom light to a supported object is handled by adding two methods to th
 
 An example used in a potion to make it brightly glow Gold is as follows: 
 ```java
-    @Override
     public float[] _lightsOutGetXYRI() {
         return new float[] {posX, posY, 100f*Settings.scale, 0.8f};
     }
 
-    @Override
     public Color[] _lightsOutGetColor() {
         return new Color[] {Color.GOLD};
     }
@@ -20,12 +18,10 @@ An example used in a potion to make it brightly glow Gold is as follows:
 
 An additional example, used to make a power that gets brighter the more stacks you have 
 ```java
-    @Override
     public float[] _lightsOutGetXYRI() {
         return new float[] {owner.hb.cX, owner.hb.cY, (100f+10*amount)* Settings.scale, (0.5f+0.05f*amount)};
     }
 
-    @Override
     public Color[] _lightsOutGetColor() {
         return new Color[] {MainModfile.MEDIUM_RUBY_COLOR};
     }
